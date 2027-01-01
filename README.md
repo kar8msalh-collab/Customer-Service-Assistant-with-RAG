@@ -1,3 +1,12 @@
+<div align="center">
+
+# RAG Bank Bot
+
+![RAG Bank Bot](WhatsApp%20Image%202027-01-01%20at%204.35.42%20AM.jpeg)
+
+**Your Smart Banking Assistant on Telegram**
+
+</div>
 🤖 AI-Powered Banking Customer Service Assistant (RAG)
 
 An intelligent banking customer service chatbot developed as part of the National Telecommunication Institute (NTI) – AI for Business Training.
