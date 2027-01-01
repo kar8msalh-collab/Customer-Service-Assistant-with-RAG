@@ -2,7 +2,7 @@
 
 # RAG Bank Bot
 
-![RAG Bank Bot](WhatsApp%20Image%202027-01-01%20at%204.35.42%20AM.jpeg)
+![RAG Bank Bot](cover.jpeg)
 
 **Your Smart Banking Assistant on Telegram**
 
