@@ -80,3 +80,16 @@ AI for Business Track
 👨‍💻 Project
 
 Developed as part of the practical AI for Business training project.
+
+
+---
+
+## 👥 Project Team
+
+Developed as part of the National Telecommunication Institute (NTI) – AI for Business Training.
+
+### Team Members
+
+1. Kareem Sobhy Mohamed Saleh
+2. Mohamed Ayman Ali Elsharqawy
+3. Mohamed Ahmed Mohamed Kandil 
