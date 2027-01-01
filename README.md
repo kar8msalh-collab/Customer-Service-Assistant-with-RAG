@@ -7,7 +7,9 @@
 **Your Smart Banking Assistant on Telegram**
 
 </div>
+
 https://github.com/kar8msalh-collab/Customer-Service-Assistant-with-RAG/blob/main/WhatsApp%20Video%202027-01-01%20at%205.34.23%20AM.mp4
+
 
 🤖 AI-Powered Banking Customer Service Assistant (RAG)
 
